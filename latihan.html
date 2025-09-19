@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Websiteku - Rizal</title>
+  <style>
+    /* === RESET & GLOBAL === */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #fef9f4, #ffe4c4);
+      color: #333;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* === HEADER === */
+    h1 {
+      color: blueviolet;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+    }
+    p {
+      font-size: 18px;
+      margin-bottom: 20px;
+      color: #0db43f;
+    }
+
+    /* === CARD IDENTITAS === */
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      padding: 20px;
+      max-width: 400px;
+      margin: 0 auto 30px auto;
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: scale(1.03);
+    }
+    ul {
+      list-style: none;
+      margin-top: 10px;
+    }
+    li {
+      padding: 5px 0;
+      font-size: 16px;
+    }
+
+    /* === GAMBAR === */
+    img {
+      width: 200px;
+      border-radius: 10px;
+      margin-top: 20px;
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    img:hover {
+      transform: rotate(-5deg) scale(1.05);
+      box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    }
+
+    /* === BUTTON === */
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: blueviolet;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.3s ease;
+    }
+    button:hover {
+      background: darkviolet;
+    }
+  </style>
+</head>
+<body>
+  <h1>Website Perkenalan Diri</h1>
+  <p>Hallo teman-teman, selamat datang di websiteku 🎉</p>
+
+  <div class="card">
+    <h4>Identitas:</h4>
+    <ul>
+      <li><strong>Nama:</strong> Rizal Tata Raharja</li>
+      <li><strong>Alamat:</strong> Srandakan, Bantul</li>
+      <li><strong>Hobi:</strong> Main Roblox</li>
+    </ul>
+  </div>
+
+  <img src="Screenshot_40.png" id="foto" alt="Foto Rizal">
+  <br>
+  <button onclick="sayHello()">Klik Aku</button>
+
+  <script>
+    // === JAVASCRIPT ===
+    const foto = document.getElementById("foto");
+
+    foto.onclick = () => {
+      alert("Hai, ini Rizal 👋");
+    };
+
+    function sayHello() {
+      alert("Terima kasih sudah berkunjung ke websiteku!");
+    }
+  </script>
+</body>
+</html>

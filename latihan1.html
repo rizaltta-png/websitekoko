@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Websiteku - Rizal</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #fdfcfb, #e2d1c3);
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    /* Navbar */
+    nav {
+      position: sticky;
+      top: 0;
+      background: blueviolet;
+      color: white;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    h1, h2 {
+      margin-bottom: 20px;
+    }
+
+    /* Card identitas */
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      padding: 20px;
+      max-width: 400px;
+      margin: 0 auto 30px auto;
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    /* Skills */
+    .skill {
+      margin: 15px 0;
+      text-align: left;
+      max-width: 400px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .bar {
+      background: #ddd;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 20px;
+      background: blueviolet;
+      width: 0;
+      border-radius: 20px;
+      transition: width 1.5s ease;
+    }
+
+    /* Galeri */
+    .gallery {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    .gallery img {
+      width: 200px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.1);
+    }
+
+    /* Lightbox */
+    #lightbox {
+      display: none;
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.8);
+      justify-content: center;
+      align-items: center;
+      z-index: 2000;
+    }
+    #lightbox img {
+      max-width: 90%;
+      max-height: 80%;
+      border-radius: 10px;
+    }
+
+    /* Contact */
+    form {
+      max-width: 400px;
+      margin: auto;
+      text-align: left;
+    }
+    input, textarea {
+      width: 100%;
+      margin: 10px 0;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+    button {
+      padding: 10px 20px;
+      background: blueviolet;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: darkviolet;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <div><strong>Rizal</strong></div>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#identitas">Identitas</a>
+      <a href="#skills">Skills</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#kontak">Kontak</a>
+    </div>
+  </nav>
+
+  <!-- Home -->
+  <section id="home">
+    <h1>Halo, Saya Rizal 👋</h1>
+    <p>Selamat datang di websitenya!</p>
+  </section>
+
+  <!-- Identitas -->
+  <section id="identitas">
+    <h2>Identitas</h2>
+    <div class="card">
+      <p><strong>Nama:</strong> Rizal Tata Raharja</p>
+      <p><strong>Alamat:</strong> Srandakan, Bantul</p>
+      <p><strong>Hobi:</strong> Main Roblox</p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Keahlian</h2>
+    <div class="skill">
+      <p>Roblox</p>
+      <div class="bar"><div class="bar-fill" style="width:90%"></div></div>
+    </div>
+    <div class="skill">
+      <p>HTML & CSS</p>
+      <div class="bar"><div class="bar-fill" style="width:70%"></div></div>
+    </div>
+    <div class="skill">
+      <p>Javascript</p>
+      <div class="bar"><div class="bar-fill" style="width:60%"></div></div>
+    </div>
+  </section>
+
+  <!-- Galeri -->
+  <section id="galeri">
+    <h2>Galeri</h2>
+    <div class="gallery">
+      <img src="Screenshot_40.png" alt="Foto 1">
+      <img src="Screenshot_40.png" alt="Foto 2">
+      <img src="Screenshot_40.png" alt="Foto 3">
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="kontak">
+    <h2>Kontak Saya</h2>
+    <form>
+      <input type="text" placeholder="Nama">
+      <input type="email" placeholder="Email">
+      <textarea rows="4" placeholder="Pesan..."></textarea>
+      <button type="submit">Kirim</button>
+    </form>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox">
+    <img src="" alt="Preview">
+  </div>
+
+  <script>
+    // === Animasi skill bar ===
+    window.addEventListener("scroll", () => {
+      document.querySelectorAll(".bar-fill").forEach(bar => {
+        ba
+
